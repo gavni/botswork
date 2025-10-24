@@ -1,0 +1,34 @@
+{
+  "969648197": {
+    "city": "Сигаево, Удмуртская Республика",
+    "auto_times": [],
+    "morning_enabled": true,
+    "morning_time": "07:00",
+    "timezone": "Europe/Samara"
+  },
+  "8032445824": {
+    "city": "Сигаево",
+    "auto_times": [
+      "00:15"
+    ],
+    "morning_enabled": true,
+    "morning_time": "7:30",
+    "timezone": "Europe/samara"
+  },
+  "7602784949": {
+    "city": "Сигаево",
+    "auto_times": [
+      "00:12"
+    ],
+    "morning_enabled": false,
+    "morning_time": "07:30",
+    "timezone": "Europe/Samara"
+  },
+  "5145409478": {
+    "city": "Сарапул",
+    "auto_times": [],
+    "morning_enabled": false,
+    "morning_time": "07:30",
+    "timezone": "Europe/Samara"
+  }
+}
